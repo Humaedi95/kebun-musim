@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Kebun Musim — Game Berkebun</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2b2118; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; image-rendering: auto; cursor: crosshair; }
+  #note { color: #d8cbb2; font: 13px sans-serif; text-align: center; padding: 6px 0 10px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="note">Kebun Musim — tanam, siram, panen. Keyboard 1-8, Q/W/E, panah, Spasi. Mouse: klik petak &amp; panel.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
